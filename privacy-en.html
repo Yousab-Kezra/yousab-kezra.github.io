@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Kezra</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0 auto; max-width: 46rem; padding: 1.5rem 1.15rem 4rem;
+         font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+         line-height: 1.85; font-size: 1.02rem; color: #1c1c1e; background: #fdfdfb; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e6e1; background: #16171a; } a { color: #8ab4f8; } }
+  h1 { font-size: 1.45rem; margin: 0 0 .25rem; }
+  .meta { color: #6b6b70; font-size: .9rem; margin-bottom: 1.5rem; }
+  .switch { display: inline-block; margin-bottom: 1.6rem; padding: .45rem .9rem; border: 1px solid #c9c9cf;
+             border-radius: 999px; text-decoration: none; color: inherit; font-size: .92rem; }
+  pre { white-space: pre-wrap; word-wrap: break-word; font: inherit; margin: 0; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #d9d9df; color: #6b6b70; font-size: .88rem; }
+  a { color: #0a58ca; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Kezra</h1>
+<div class="meta">Last updated: 24 December 2026 · version 2026-12-25.1</div>
+<a class="switch" href="./privacy.html">اقرأها بالعربي</a>
+<pre>Privacy Policy — Kezra
+Last updated: 24 December 2026
+
+We respect your privacy. Below is a clear statement of everything the app does with your data.
+
+1. The app runs on your device
+All your data (accounts, transactions, the monthly plan, goals, held money, and settings) is stored on your device alone, in an encrypted database. The app uses the internet for two optional features only: the AI help (section 9) and sharing one message rule after you approve it (section 10). Both are off from the first install and send nothing unless you turn them on. It contains no analytics, no ads and no tracking tools, and no payments pass through it at present. If any of this changes, the app and this page will be updated before the change takes effect.
+
+2. Bank messages and app notifications
+Purpose: to record your transactions automatically instead of you writing them yourself.
+What is read: incoming messages from the senders you have allowed, and also the notifications that appear on your phone from one app you pick yourself (a wallet app, for example) - and that is entirely optional: notifications are not read unless you have turned on &quot;read notifications&quot; in Settings and picked the app, and it stops at any time from the same place or by withdrawing the permission in Android settings. While it is off, the app sees no notification at all.
+What is kept: the amount, the merchant or sender, the date, the transaction type, the category, and a digital fingerprint (hash) of the message so that the same transaction is not recorded twice. The text of the message itself is kept on your phone, inside the encrypted database, for 90 days as evidence of what the app read. It is never sent anywhere, it is deleted with the transaction it produced, and the cleanup of older text runs when you next open the app. Copies you made earlier keep whatever they held, because the app cannot reach into a file it handed to you.
+Where: on your device alone, inside the encrypted database.
+Who it is shared with: no one, except in two optional cases that are separate from each other. The first is the AI help (section 9): when it is on and the app cannot read a message by itself, one sentence of that message goes out after masking. The second is a shared rule (section 10): the shape of the message leaves, with no digits and no names. In both cases the message text itself is never sent, and nothing is ever sold.
+How to stop it: Settings → Messages → stop reading messages, or withdraw the permission from Android settings.
+
+3. Data you type yourself
+Your name (optional), account names and balances, transactions, fixed items, allocations, goals, held money and people. All of it stays on your device and is used only to show your numbers and balances.
+
+4. Security
+The database is encrypted. The PIN and the recovery code are stored as a hash with a salt, not as readable text. The recovery code is shown once during setup and cannot be shown again. No system is absolutely secure, so keep a backup and make sure nobody knows your PIN.
+
+5. Backup
+There are three kinds of copies, and only one of them leaves the app. (a) The copy you export yourself from Settings → Security and data → Data: the export asks for a password and will not save a file without one, the key is derived from your password with PBKDF2-HMAC-SHA256 (310,000 rounds) and the file is sealed with AES-256-GCM, so it cannot be read without that password, and there is no way to recover the password if it is lost. (b) The scheduled copy the app makes for itself: it stays inside the app private storage, and it is encrypted with a password you set when you turn the schedule on - not with the phone key - so it opens on any phone with that password, and if the password is lost there is no way to recover it or to open those copies again. At most five are kept and the oldest is removed. (c) The safety copy taken before &quot;erase all data&quot;: it also stays inside the app private storage, at most five are kept, and you can delete them from the same screen. The app never uploads a copy anywhere on its own.
+The app does not use the Android automatic backup: it never uploads your data to Google, and your data does not move to a new phone through the system. The automatic backup the app schedules itself stays inside the app private storage on the phone, encrypted with a password you set, is deleted with &quot;erase all data&quot;, and its schedule can be turned off in Settings at any time.
+
+6. Retention and deletion
+Your data stays on your device until you delete it, with one exception: the text of a bank message is removed on its own after the 90 days in section 2. Deleting all data from Settings erases the accounts, the transactions, the plan, the learned rules and the scheduled copies, and the app takes one safety copy before erasing, which stays on the phone until you delete it from the same screen: until then that copy is the one thing the erase did not remove. Removing the app erases its data from the device unless you have made a backup yourself.
+
+7. Children
+The app is not intended for anyone under eighteen.
+
+8. Your rights
+You have the right to see your data, to correct it, to erase it, to withdraw your consent to the reading of messages at any time, and to restrict processing. All of that is available inside the app: Settings → Security and data → Data (export a full copy, or erase all data), and Settings → Messages (stop reading the messages).
+These rights are granted to you by the Personal Data Protection Law No. 151 of 2020 and its Executive Regulations No. 816 of 2025. Since your data is stored on your device alone, and the developer neither reaches it nor processes it on any server - except for the masked sentence sent to the AI provider (section 9) and the shape of a rule you approve to share (section 10), and the identifiers in those two features (the install token and the hashed device identifier) - you exercise these rights directly from your device. If you have a question about your data or an objection to its processing, contact us at the address at the end of this policy.
+
+9. AI help (optional, off by default)
+Purpose: to understand a bank message the app could not read.
+When: only while the feature is on and you have agreed to this page, and the app could not read a bank message by itself. If the feature is off, nothing is sent.
+What is sent: the sentence after masking, so every amount becomes a marker ([A1], [A2]…), and account and card numbers, links and your name are removed. The type of the account the message is about (not every account you have) and that account&#x27;s pocket key go with it in a coded form such as [BANK/BASE], together with the default category names built into the app. Account names, pocket names and any category created by the user are never sent.
+What is never sent: amounts, account numbers, your balances, your transactions, people, the backup, and the names of the accounts, pockets and categories created by the user.
+Where: to an external AI service provider, through the developer&#x27;s server, with no user account, and the sentence text is not stored on the server. This is a different destination from the one in section 10, which goes to the developer&#x27;s own database, not to the AI provider.
+What comes back: the transaction type, the category and the account only. The app puts the amount in from the number you typed.
+Limits: a limited number of calls each day, and a token for each install that can be stopped from the server. The limit is twenty messages a day on this phone at most, the card shows how many are left today, and the server also caps the free messages per device. With each call the app sends a hashed device identifier: a SHA-256 hash of a fixed salt, the package name and the phone&#x27;s Android ID. It is used only to count the free messages once per device, the raw Android ID never leaves the phone, and it is never used for advertising, analytics or tracking.
+How to stop it: Settings → Messages → AI, and turning it off prevents any send at that moment. If you never turn it on, nothing is sent at all.
+
+10. Shared rules (optional, off from the first install)
+Purpose: a rule the app learned from one message becomes available to other users, instead of everyone learning it alone.
+When: after your explicit agreement to the feature itself (a separate agreement, not a buried line), and then your approval of each rule, one rule at a time. The feature is off from the first install, and no rule is sent before you turn it on yourself. In the store build the switch stays locked until Google accepts the SMS data declaration, and nothing is sent while it is locked.
+Plainly: the app is offering to share EXAMPLES OF THE SHAPE OF YOUR MESSAGES - the fixed words around an amount (such as &quot;purchase at&quot; and &quot;for the amount of&quot;), the slot names, and the category you chose. They are not whole messages, and they carry no amount, no number, no merchant name and not your name, but they are built from real messages on your phone, which is why it is said to you plainly before you turn it on. The feature is basic to the app but secondary to you: the app works completely without it.
+What is sent: the shape of the message turned into placeholders - the fixed words around the amount, the slot names, and the category you chose. With it go a fingerprint of that shape, so the same rule is not counted twice, and a random code made for each install, which is not linked to your name or your phone number.
+What is never sent: the amount, any digit, account and card numbers, your balances, your transactions, people, merchant names, your name, the message text, and the backup file. If a name cannot be removed from the shape, the rule is not uploaded.
+Where: to the developer&#x27;s own database, hosted on Supabase, not to the AI provider, with no user account and no password.
+Who sees it: the developer sees the submissions, and only the approved rules become part of the shared set that the app reads. No personal data is published with a rule.
+Limits: the app sends at most ten submissions a day from one phone, the server has its own daily limit, and the installation token can be switched off from the server. If a submission fails, the rule stays on your phone and is retried later.
+Stopping it: Settings → Messages → Share rules. Stopping it blocks any sending immediately, and the rules already on your phone keep working.
+
+11. Changes
+If a material change happens, it will appear in the app and on the policy page before it takes effect.
+
+12. Contact
+For any question about privacy: Yousab.s.mounir@gmail.com
+Developer: Yousab Serag Mounir</pre>
+<footer>Kezra · <a href="./privacy.html">سياسة الخصوصية</a> · <a href="./privacy-en.html">Privacy Policy</a> ·
+<a href="./terms.html">شروط الاستخدام</a> · <a href="./terms-en.html">Terms of Use</a></footer>
+</body>
+</html>
